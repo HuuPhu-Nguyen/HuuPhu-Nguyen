@@ -13,7 +13,17 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-mobile-dark.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/profile-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <img src="./assets/profile-light.svg" alt="Phu Nguyen. I build backend systems and study how transformers compute. CS + Mathematics at Dickinson College, with a minor in Music. Graduating May 2027. Selected projects: TaskFlow 2 and E-commerce API. Linked technology icons follow." width="100%" align="top">
+  <img src="./assets/profile-light.svg" alt="I build backend systems and study how transformers compute. CS + Mathematics at Dickinson College, with a minor in Music. Graduating May 2027. Selected project repositories follow." width="100%" align="top">
+</picture></div>
+
+<div><a href="https://github.com/HuuPhu-Nguyen/Task-Flow-2" title="Open TaskFlow 2 repository" aria-label="Open TaskFlow 2 repository"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-1-mobile-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-1-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><img src="./assets/project-1-light.svg" alt="TaskFlow 2. Distributed task execution with durable recovery, lease-based retries, and stale-result fencing. Java 21 · RabbitMQ · SQLite · MinIO." width="100%" align="top"></picture></a></div>
+<div><a href="https://github.com/HuuPhu-Nguyen/EcommerceAPI" title="Open E-commerce API repository" aria-label="Open E-commerce API repository"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-2-mobile-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-2-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><img src="./assets/project-2-light.svg" alt="E-commerce API. Checkout, idempotent payments and refunds, with ledger records and reconciliation checks. Spring Boot · PostgreSQL · Keycloak · Stripe." width="100%" align="top"></picture></a></div>
+
+<div><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/tools-heading-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/tools-heading-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-heading-dark.svg">
+  <img src="./assets/tools-heading-light.svg" alt="02 - Tools I work with" width="100%" align="top">
 </picture></div>
 
 <div>

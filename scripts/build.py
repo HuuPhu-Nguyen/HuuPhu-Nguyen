@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 from datetime import date, timedelta
 from functools import lru_cache
-import base64, json, re, textwrap
+import base64, hashlib, json, re, textwrap
 from fetch_activity import validate_snapshot
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -101,6 +101,12 @@ def label(x,y,text,p,size=11,**attrs):
 def image_uri(path):
     mime = 'image/jpeg' if path.suffix=='.jpg' else 'image/svg+xml'
     return 'data:'+mime+';base64,'+base64.b64encode(path.read_bytes()).decode()
+
+
+def asset_url(relative):
+    """Change the image URL whenever its content changes, avoiding stale artwork."""
+    version = hashlib.sha256((ASSETS / relative).read_bytes()).hexdigest()[:12]
+    return f'./assets/{relative}?v={version}'
 
 @lru_cache(maxsize=None)
 def font_face(family, filename, weight, style):
@@ -248,15 +254,7 @@ def tools_heading(theme, mobile=False):
 def tool_links():
     """Real README links provide native tooltips and keyboard/touch navigation."""
     def piece(stem, width, title=''):
-        name = escape(title, quote=True)
-        return (
-            '<picture>'
-            f'<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/tools/{stem}-mobile-dark.svg">'
-            f'<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/tools/{stem}-mobile-light.svg">'
-            f'<source media="(prefers-color-scheme: dark)" srcset="./assets/tools/{stem}-dark.svg">'
-            f'<img src="./assets/tools/{stem}-light.svg" alt="{name}" title="{name}" width="{width}" align="top">'
-            '</picture>'
-        )
+        return picture('tools/' + stem, title, width=width, title=title, compact=True)
     icons = []
     for name, stem in ICONS:
         title = escape(name, quote=True)
@@ -269,7 +267,7 @@ def tool_links():
         row = icons[i:i+TOOL_COLUMNS]
         blanks = TOOL_COLUMNS - len(row)
         rows.append('<div>' + piece('left', TOOL_SLOT_WIDTH) + ''.join(row)
-                    + piece('empty', TOOL_SLOT_WIDTH) * blanks
+                    + (piece('empty', TOOL_SLOT_WIDTH) * blanks if blanks else '')
                     + piece('right', TOOL_SLOT_WIDTH) + '</div>')
     return '<div>\n<div>' + picture('tools/top', '', height=24) + '</div>\n' + '\n'.join(rows) + '\n<div>' + picture('tools/bottom', '', height=24) + '</div>\n</div>'
 
@@ -397,10 +395,10 @@ def picture(base,alt,*,height=None,width='100%',title='',compact=False):
     height_attr = f' height="{height}"' if height is not None else ''
     title_attr = f' title="{escape(title,quote=True)}"' if title else ''
     markup = f'''<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/{base}-mobile-dark.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/{base}-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/{base}-dark.svg">
-  <img src="./assets/{base}-light.svg" alt="{escape(alt,quote=True)}" width="{width}"{height_attr}{title_attr} align="top">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{asset_url(base + '-mobile-dark.svg')}">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="{asset_url(base + '-mobile-light.svg')}">
+  <source media="(prefers-color-scheme: dark)" srcset="{asset_url(base + '-dark.svg')}">
+  <img src="{asset_url(base + '-light.svg')}" alt="{escape(alt,quote=True)}" width="{width}"{height_attr}{title_attr} align="top">
 </picture>'''
     return re.sub(r'>\s+<', '><', markup) if compact else markup
 
@@ -414,7 +412,7 @@ def readme():
     return '\n\n'.join(parts)+'\n'
 
 def preview(body):
-    content=re.sub(r'\./(assets/[^"\s]+\.svg)',lambda m:image_uri(ROOT/m.group(1)),body)
+    content=re.sub(r'\./(assets/[^"\s?]+\.svg)(?:\?v=[a-f0-9]+)?',lambda m:image_uri(ROOT/m.group(1)),body)
     return (LOCAL/'preview-template.html').read_text(encoding='utf-8').replace('<!-- PROFILE -->',content)
 
 def main():

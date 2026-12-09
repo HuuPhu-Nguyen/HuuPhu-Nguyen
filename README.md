@@ -45,8 +45,8 @@
 </div>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg?v=947b1ffb56d4">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity-mobile-light.svg?v=e48d737afa8c">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=39fb9b77c03f">
-  <img src="./assets/activity-light.svg?v=f1dc35fd8115" alt="435 GitHub contributions · 07 Dec 2025 – 08 Dec 2026. In pursuit of the essential." width="100%" align="top">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity-mobile-dark.svg?v=5f548f05a5e7">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity-mobile-light.svg?v=437e8add6273">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=0572fdaa201c">
+  <img src="./assets/activity-light.svg?v=3ec71b139915" alt="435 GitHub contributions · 07 Dec 2025 – 09 Dec 2026. In pursuit of the essential." width="100%" align="top">
 </picture>

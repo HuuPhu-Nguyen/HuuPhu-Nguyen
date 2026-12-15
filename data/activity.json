@@ -2,44 +2,9 @@
   "schema_version": 1,
   "username": "HuuPhu-Nguyen",
   "source_url": "https://github.com/users/HuuPhu-Nguyen/contributions",
-  "fetched_at": "2026-12-12T22:30:21+00:00",
-  "total": 437,
+  "fetched_at": "2026-12-15T02:15:29+00:00",
+  "total": 432,
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 5,
-      "level": 2
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -528,7 +493,7 @@
     {
       "date": "2026-03-21",
       "count": 12,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-03-22",
@@ -693,7 +658,7 @@
     {
       "date": "2026-04-23",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-04-24",
@@ -943,22 +908,22 @@
     {
       "date": "2026-06-12",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-06-13",
       "count": 13,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-06-14",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-06-15",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-06-16",
@@ -993,7 +958,7 @@
     {
       "date": "2026-06-22",
       "count": 11,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-06-23",
@@ -1008,7 +973,7 @@
     {
       "date": "2026-06-25",
       "count": 14,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-06-26",
@@ -1018,7 +983,7 @@
     {
       "date": "2026-06-27",
       "count": 8,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-06-28",
@@ -1038,7 +1003,7 @@
     {
       "date": "2026-07-01",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-07-02",
@@ -1048,12 +1013,12 @@
     {
       "date": "2026-07-03",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-07-04",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-07-05",
@@ -1088,17 +1053,17 @@
     {
       "date": "2026-07-11",
       "count": 11,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-07-12",
       "count": 11,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-07-13",
       "count": 14,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-07-14",
@@ -1108,7 +1073,7 @@
     {
       "date": "2026-07-15",
       "count": 13,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-07-16",
@@ -1148,7 +1113,7 @@
     {
       "date": "2026-07-23",
       "count": 9,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-07-24",
@@ -1168,22 +1133,22 @@
     {
       "date": "2026-07-27",
       "count": 12,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-07-28",
       "count": 9,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-07-29",
       "count": 12,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-07-30",
       "count": 8,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-07-31",
@@ -1353,7 +1318,7 @@
     {
       "date": "2026-09-02",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-09-03",
@@ -1823,7 +1788,7 @@
     {
       "date": "2026-12-05",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-12-06",
@@ -1857,6 +1822,21 @@
     },
     {
       "date": "2026-12-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
